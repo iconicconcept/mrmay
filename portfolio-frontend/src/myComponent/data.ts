@@ -11,7 +11,7 @@ export const projectCardDetails = [
     code: "https://github.com/iconicconcept",
     live: "https://usevelcro.com",
     lock: "code",
-    note: "Client project — code private under NDA",
+    // note: "Client project — code private under NDA",
   },
   {
     id: "2",
@@ -25,7 +25,7 @@ export const projectCardDetails = [
     code: "https://github.com/iconicconcept",
     live: "https://omolewahospital.com",
     lock: "code",
-    note: "Client project — code private under NDA",
+    // note: "Client project — code private under NDA",
   },
   {
     id: "4",
@@ -39,7 +39,7 @@ export const projectCardDetails = [
     code: "https://github.com/iconicconcept",
     live: "https://criptpay.com",
     lock: "code",
-    note: "Client project — code private under NDA",
+    // note: "Client project — code private under NDA",
   },
   {
     id: "4",
@@ -53,7 +53,7 @@ export const projectCardDetails = [
     code: "https://github.com/iconicconcept",
     live: "https://formode.ke",
     lock: "code",
-    note: "Client project — code private under NDA",
+    // note: "Client project — code private under NDA",
   },
   {
     id: "5",
