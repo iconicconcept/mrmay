@@ -64,57 +64,6 @@ body {
   }
 }
 
-.circle {
-  position: absolute;
-  width: 120px;
-  height: 120px;
-  background: rgb(144, 238, 144, 0.2);
-  border-radius: 50%;
-  animation: move 8s linear infinite;
-}
-
-.circle:nth-child(1) {
-  top: 5%;
-  left: 5%;
-  animation-delay: 0s;
-}
-
-.circle:nth-child(2) {
-  top: 50%;
-  left: 30%;
-  animation-delay: 2s;
-}
-
-.circle:nth-child(3) {
-  top: 10%;
-  right: 20%;
-  animation-delay: 4s;
-}
-
-.circle:nth-child(4) {
-  bottom: 10%;
-  left: 80%;
-  animation-delay: 6s;
-}
-
-@keyframes move {
-  0% {
-    transform: translate(0, 0);
-  }
-  25% {
-    transform: translate(-2000px, 100px);
-  }
-  50% {
-    transform: translate(150px, -150px);
-  }
-  75% {
-    transform: translate(-100px, -100px);
-  }
-  100% {
-    transform: translate(0, 0);
-  }
-}
-
 .glow-button{
     transition: box-shadow 0.3 ease !important;
     cursor: pointer !important;

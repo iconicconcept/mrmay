@@ -5,7 +5,6 @@ import {
   ArrowRight,
   Code,
   Facebook,
-  FolderGit,
   Github,
   GlobeIcon,
   NetworkIcon,
@@ -97,12 +96,6 @@ const Home = ({ text }: Text) => {
         id="Home"
       >
         <div className="relative items-start md:items-center justify-start md:justify-center w-full h-full flex flex-col px-5 md:px-20 lg:px-20 pt-15 pb-5 md:pt-0 lg:pt-0 md:pb-10 lg:pb-10">
-          <div className="absolute top-0 left-0 z-0 w-[100%] h-[100%] overflow-hidden">
-            <span className="circle"></span>
-            <span className="circle"></span>
-            <span className="circle"></span>
-            <span className="circle"></span>
-          </div>
           <Header />
           <div className="grid mt-12 md:mt-0 lg:mt-20 mb-5 lg:mb-0 items-start gap-12 md:gap-0 lg:gap-0 grid-cols-1 md:grid-cols-2 lg:grid-cols-2 h-auto md:h-auto lg:h-auto">
             <div className="flex flex-col items-start gap-5 text-start">
@@ -190,8 +183,8 @@ const Home = ({ text }: Text) => {
                   }`}
                 >
                   <img
-                    src="/mubaraq1.png"
-                    className="h-full w-full rounded-2xl"
+                    src="/mygraypicture.jpeg"
+                    className="h-full w-full rounded-2xl object-cover"
                     alt="Profile"
                   />
                 </div>
@@ -438,40 +431,6 @@ const Home = ({ text }: Text) => {
                         </button>
                       ) : (
                         <>
-                          {item.lock === "code" ? (
-                            <button
-                              onClick={() =>
-                                toast("Client undisclosed project")
-                              }
-                              className={`px-5 rounded-[8px] font-normal py-2 cursor-pointer text-white transition-all duration-300 hover:scale-105 ${
-                                isDark
-                                  ? "bg-green-600 hover:bg-green-500"
-                                  : "bg-emerald-950 hover:bg-emerald-900"
-                              }`}
-                            >
-                              <div className="flex gap-2 items-center">
-                                <Lock className="size-3 mt-1" /> Locked
-                              </div>
-                            </button>
-                          ) : (
-                            <button
-                              className={`px-5 rounded-[8px] font-normal py-2 cursor-pointer text-white transition-all duration-300 hover:scale-105 ${
-                                isDark
-                                  ? "bg-green-600 hover:bg-green-500"
-                                  : "bg-emerald-950 hover:bg-emerald-900"
-                              }`}
-                            >
-                              <a
-                                href={item.code}
-                                target="_blank"
-                                rel="noreferrer"
-                                className="flex gap-2 items-center"
-                              >
-                                <FolderGit className="size-3 mt-1" /> Code
-                              </a>
-                            </button>
-                          )}
-
                           <button
                             className={`px-5 rounded-[8px] font-normal border py-2 cursor-pointer text-white flex items-center gap-1 transition-all duration-300 hover:scale-105 ${
                               isDark

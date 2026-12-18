@@ -1,5 +1,19 @@
 export const projectCardDetails = [
   {
+    id: "0",
+    alt: "privtutor tutoring management platform",
+    image: "/privtutor.png",
+    head: "PrivTutor",
+    stack: "Nextjs",
+    stack2: "Typescript",
+    stack3: "Expressjs",
+    parag:
+      "An all-in-one platform for private tutors and academies: lessons, homework, invoices, payments and a parent portal.",
+    code: "https://github.com/iconicconcept",
+    live: "https://privtutor.site",
+    lock: "code",
+  },
+  {
     id: "1",
     alt: "velcro whatsapp payment",
     image: "/velcro-dashboard.png",
