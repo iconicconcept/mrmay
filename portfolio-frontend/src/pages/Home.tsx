@@ -89,9 +89,6 @@ const Home = ({ text }: Text) => {
                     : "bg-green-100 border-green-200"
                 }`}
               >
-                <span className="relative flex h-3 w-3">
-                  <span className="relative inline-flex h-3 w-3 rounded-full bg-green-500"></span>
-                </span>
                 <span
                   className={`text-sm font-semibold transition-colors duration-300 ${
                     isDark ? "text-green-200" : "text-green-800"
