@@ -194,13 +194,13 @@ const Home = ({ text }: Text) => {
                 isDark ? "text-slate-300" : "text-emerald-950"
               }`}
             >
-              I'm a passionate and versatile Full-Stack Developer with a strong
-              focus on {""}{" "}
-              <span className="font-medium">Frontend development</span> {""}
-              crafting high quality, scalable, and engaging user interfaces.
-              Over the past year, I've honed my skills building real-world web
-              solutions from dynamic and scalable landing pages to fully
-              functional web applications.
+              I'm a passionate and versatile{" "}
+              <span className="font-medium">Full-Stack Developer</span> who
+              builds complete products, from polished, responsive interfaces to
+              the APIs, databases, authentication and payment systems behind
+              them. I've shipped real-world platforms used by businesses and
+              their customers, including tutoring management, hospital
+              systems and payment solutions.
             </p>
           </div>
           <div className="gap-3 grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3">

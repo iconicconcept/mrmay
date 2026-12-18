@@ -3,7 +3,7 @@ import Projects from "./pages/Projects";
 import { Routes, Route } from "react-router";
 
 const myText =
-  "I am a Full-Stack Developer with hands-on experience building high quality, robust and scalable digital solutions. I focus on Frontend development, turning complex UIs into functional web applications that have real-world impact.";
+  "I am a Full-Stack Developer who builds complete products end to end, from clean, responsive interfaces to secure APIs, databases and payment integrations. I turn ideas into reliable, scalable web applications that solve real problems for real users.";
 
 function App() {
   return (
