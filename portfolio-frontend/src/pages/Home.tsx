@@ -30,29 +30,12 @@ const Home = ({ text }: Text) => {
   const [subject, setSubject] = useState<string>("");
   const [message, setMessage] = useState<string>("");
   const [loading, setloading] = useState<boolean>(false);
-  const [displayedText, setDisplayedText] = useState("");
 
   useEffect(() => {
     AOS.init({
       duration: 1300,
     });
   }, []);
-
-  useEffect(() => {
-    setDisplayedText("");
-    if (!text) return;
-    let index = 0;
-    const interval = setInterval(() => {
-      if (index >= text.length) {
-        clearInterval(interval);
-        return;
-      }
-      setDisplayedText((prev) => prev + (text[index] ?? ""));
-      index++;
-    }, 29);
-
-    return () => clearInterval(interval);
-  }, [text]);
 
   const handleSendEmail = (e: React.MouseEvent<HTMLButtonElement>) => {
     e.preventDefault();
@@ -139,7 +122,7 @@ const Home = ({ text }: Text) => {
                   isDark ? "text-slate-300" : "text-slate-700"
                 }`}
               >
-                {displayedText}
+                {text}
               </p>
               <div className="flex w-max flex-row gap-3 relative z-10">
                 <a
