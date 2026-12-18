@@ -236,7 +236,8 @@ const Home = ({ text }: Text) => {
                     isDark ? "text-slate-300" : "text-slate-700"
                   }`}
                 >
-                  Building responsive and scalable full-stack applications
+                  Building end-to-end applications, from responsive interfaces
+                  to secure APIs, databases and payment systems
                 </p>
               </div>
             </div>
