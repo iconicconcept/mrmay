@@ -42,7 +42,7 @@ export const projectCardDetails = [
   {
     id: "4",
     alt: "criptpay",
-    image: "/criptpay.png",
+    image: "/newcriptpay.png",
     head: "Criptpay",
     stack: "Nextjs",
     stack2: "Nodejs",
