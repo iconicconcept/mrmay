@@ -451,15 +451,6 @@ const Home = ({ text }: Text) => {
                         </>
                       )}
                     </div>
-                    {item.note && (
-                      <p
-                        className={`text-xs italic mt-1 transition-colors duration-300 ${
-                          isDark ? "text-slate-400" : "text-slate-500"
-                        }`}
-                      >
-                        {item.note}
-                      </p>
-                    )}
                   </div>
                 </div>
               </div>
